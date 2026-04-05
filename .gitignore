@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+dist/
+.venv
+
+# IDEs
+.vscode/
+
+# Project specific
+downloads/
+temp/
+config.local.py
+
+
+# Logs
+*.log
+logs/
